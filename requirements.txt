@@ -1,5 +1,3 @@
-pandas  
-numpy
-seaborn
-matplotlib
--e .
+pandas>=2.0
+lifetimes==0.11.3
+jupyter
